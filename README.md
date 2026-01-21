@@ -1,4 +1,4 @@
-an industrial-grade, scientific calculation suite built for Photovoltaic (PV) system design engineers, EPC (Engineering, Procurement, and Construction) firms, and solar consultants. Unlike basic online calculators, this tool utilizes high-precision power electronics formulas and thermal physics models to ensure system reliability and safety under extreme real-world conditions.
+This application is an industrial-grade, scientific calculation suite built for Photovoltaic (PV) system design engineers, EPC (Engineering, Procurement, and Construction) firms, and solar consultants. Unlike basic online calculators, this tool utilizes high-precision power electronics formulas and thermal physics models to ensure system reliability and safety under extreme real-world conditions.
 
 Built With
 React.js: A modern, component-based frontend architecture.
